@@ -1,0 +1,8 @@
+{
+  "qc_passed": true,
+  "dataset_title": "Comparison of Feature Vector Compositions to Enhance the Performance of NIRS-BCI-triggered Robotic Hand Orthosis for Post-stroke Motor Recovery",
+  "modality": "nirs",
+  "n_subjects": 7,
+  "n_recordings": 7,
+  "recording_hours": 1.575167
+}
