@@ -1,0 +1,82 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Jongseung Lee": {
+      "orcid": "0000-0002-7212-5932"
+    },
+    "Mukae, Nobutaka": {},
+    "Arata, Jumpei": {},
+    "Iihara, Koji": {},
+    "Hashizume, Makoto": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.6084/m9.figshare.7251785.v2",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.3390/app9183845",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001463",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001463",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Comparison of Feature Vector Compositions to Enhance the Performance of NIRS-BCI-triggered Robotic Hand Orthosis for Post-stroke Motor Recovery",
+  "license": "CC0-1.0",
+  "dataset_type": "derivative",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "resource_type_specific": "fNIRS Dataset",
+  "sizes": [
+    "7.33 MB (8 files)"
+  ],
+  "formats": [
+    ".html",
+    ".json",
+    ".md",
+    ".snirf",
+    ".tsv"
+  ],
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from seven neurologically intact, right-handed male participants performing a motor execution task (closing and opening the right hand). The data were collected to compare feature vector compositions for an NIRS-based brain-computer interface that triggers a robotic hand orthosis for post-stroke motor recovery. The release holds oxygenated and deoxygenated haemoglobin concentration changes from nine channels over C3, converted to BIDS-NIRS (SNIRF).",
+  "methods_description": "Recordings used a Shimadzu LABNIRS system (780, 805 and 830 nm) with nine channels formed by four emitter-detector pairs positioned over C3, sampled at about 8.33 Hz. Each session had a 60 s rest followed by 15 unit trials of 50 s, each consisting of ready (5 s), hand-closing (15 s) and hand-opening (30 s) periods.",
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "near-infrared spectroscopy"
+    },
+    {
+      "term": "Brain-Computer Interfaces",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
+    },
+    {
+      "term": "motor execution"
+    },
+    {
+      "term": "stroke rehabilitation"
+    },
+    {
+      "term": "robotic hand orthosis"
+    },
+    {
+      "term": "hemoglobin concentration"
+    }
+  ],
+  "source_hash": "90a22e8cb7030eccc2fbde6507eeb12405b39c95e6d147ee86194224149a1131"
+}
