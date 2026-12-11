@@ -1,0 +1,42 @@
+{
+  "Name": "Comparison of Feature Vector Compositions to Enhance the Performance of NIRS-BCI-triggered Robotic Hand Orthosis for Post-stroke Motor Recovery",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "derivative",
+  "License": "CC0-1.0",
+  "Authors": [
+    "Jongseung Lee",
+    "Mukae, Nobutaka",
+    "Arata, Jumpei",
+    "Iihara, Koji",
+    "Hashizume, Makoto"
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.6084/m9.figshare.7251785.v2",
+    "https://figshare.com/articles/dataset/Comparison_of_Feature_Vector_Compositions_to_Enhance_the_Performance_of_NIRS-BCI-triggered_Robotic_Hand_Orthosis_for_Post-stroke_Motor_Recovery/7251785",
+    "https://doi.org/10.3390/app9183845"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "Depositor processing (as released)",
+      "Description": "The release holds oxygenated haemoglobin (HbO) and deoxygenated haemoglobin (HbR) concentration changes and no measured light intensities; this copy converts the released values unchanged. Processing not described by the source: neither the repository record nor the files of the release say how these values were produced from the measured intensities. Source format as read by the converter: signal tables."
+    },
+    {
+      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Version": "a592a70c51",
+      "CodeURL": "https://github.com/nemarDatasets/nm000845/tree/main/code",
+      "Description": "Conversion of the public release to BIDS-NIRS"
+    }
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://figshare.com/articles/dataset/Comparison_of_Feature_Vector_Compositions_to_Enhance_the_Performance_of_NIRS-BCI-triggered_Robotic_Hand_Orthosis_for_Post-stroke_Motor_Recovery/7251785",
+      "DOI": "10.6084/m9.figshare.7251785.v2",
+      "Version": "1"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.3390/app9183845).",
+  "EthicsApprovals": [
+    "approval by the institutional review boards and ethics committees of Kyushu University Hospital (IRB # 27035)"
+  ],
+  "Version": "1.0.0"
+}
