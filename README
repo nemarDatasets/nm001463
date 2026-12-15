@@ -30,9 +30,9 @@ Jongseung Lee, Mukae, Nobutaka, Arata, Jumpei, Iihara, Koji, Hashizume, Makoto. 
 - Ethics approvals recorded in dataset_description.json: approval by the institutional review boards and ethics committees of Kyushu University Hospital (IRB # 27035).
 
 
-## At a glance
+## At a glance (verified file counts)
 
-- 7 participant(s); 7 SNIRF recording(s); task(s): motorexecution; device (sidecar): Shimadzu LABNIRS; sampling 8.33333 Hz (conversion is preserving BIDS structure; details in Conversion below).
+- 7 participant(s), 0 session(s), 7 recording(s) (.snirf), 18 channels.
 
 ## Contents of this copy
 
