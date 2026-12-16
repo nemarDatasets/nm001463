@@ -15,9 +15,10 @@ Jongseung Lee, Mukae, Nobutaka, Arata, Jumpei, Iihara, Koji, Hashizume, Makoto. 
 
 ## Source
 
-- Repository: figshare (figshare:7251785)
+- Repository: figshare (figshare:7251785, version 2)
 - Dataset DOI: https://doi.org/10.6084/m9.figshare.7251785.v2
-- URL: https://figshare.com/articles/dataset/Comparison_of_Feature_Vector_Compositions_to_Enhance_the_Performance_of_NIRS-BCI-triggered_Robotic_Hand_Orthosis_for_Post-stroke_Motor_Recovery/7251785
+- URL: https://figshare.com/articles/dataset/Comparison_of_Feature_Vector_Compositions_to_Enhance_the_Performance_of_NIRS-BCI-triggered_Robotic_Hand_Orthosis_for_Post-stroke_Motor_Recovery/7251785/2
+- Source revision provenance: both the seven converted signal files (`h1_me.mat` through `h7_me.mat` inside `Data Set.zip`) and the accompanying documentation (`Data Description.pdf`, `Results.xlsx`) come from Figshare version 2 (`10.6084/m9.figshare.7251785.v2`), not version 1.
 - Creators (repository metadata): Jongseung Lee; Mukae, Nobutaka; Arata, Jumpei; Iihara, Koji; Hashizume, Makoto
 - Publication year: 2019
 - Licence stated by the source: CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/legalcode)
@@ -87,7 +88,7 @@ Acquisition facts that the recording files do not state, with where each value c
 - task onsets are the release's common schedule (h_TaskOnTimes.mat), not per-recording triggers.
 - Results.xlsx (classification results) not converted.
 
-## Quality checks and associated paper (version 1.0.1)
+## Quality checks and associated paper (version 1.0.2)
 
 - Conversion and quality-check scripts were run during ingestion and are not bundled inside this BIDS repository.
 - Ingestion QC summary: unit check FLAG (hbo: declared unit implies median SD 136 uM (outside 0.005-50.0 uM); magnitudes fit mM (scaling factor ~1e+1); declared unit implies median SD 198 uM (outside 0.005-50.0 uM); magnitudes fit uM (scaling factor ~1e+4); hbr: declared unit implies median SD 168 uM (outside 0.005-50.0 uM); magnitudes fit); channel layout CONSISTENT, 0 outlier recordings.

@@ -1,3 +1,6 @@
+1.0.2 2026-12-16
+  - Pin SourceDatasets.Version and URL to Figshare version 2 (10.6084/m9.figshare.7251785.v2) and document in README that both the 7 converted recordings (h1_me.mat..h7_me.mat in Data Set.zip) and Data Description.pdf come from version 2.
+
 1.0.1 2026-12-15
   - Reconcile README counts with committed BIDS tree (7 participants, 7 .snirf recordings, 18 channels).
 
