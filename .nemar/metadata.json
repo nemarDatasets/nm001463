@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Comparison of Feature Vector Compositions to Enhance the Performance of NIRS-BCI-triggered Robotic Hand Orthosis for Post-stroke Motor Recovery",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from seven neurologically intact, right-handed participants performing a right-hand closing and opening motor execution task. Oxygenated and deoxygenated haemoglobin concentration changes were recorded over the left motor cortex (C3) with a Shimadzu LABNIRS system. The data were collected to compare feature vector compositions for an NIRS-BCI-triggered robotic hand orthosis for post-stroke motor recovery, and are provided here in BIDS-NIRS (SNIRF) format.",
-  "methods_description": "Nine channels formed by four emitter-detector pairs were positioned over C3 (10-20 system) and recorded with a Shimadzu LABNIRS system at a sampling interval of 120 ms (8.33 Hz) using wavelengths of 780, 805 and 830 nm. Each session consisted of a 60 s rest followed by 15 unit trials of 50 s: 5 s ready, 15 s hand-closing and 30 s hand-opening. HbO and HbR concentration changes are released unchanged in mM*cm.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from seven neurologically intact, right-handed participants performing a hand closing and opening motor execution task. Each session had a 60 s rest followed by 15 unit trials, and recordings were made over the left motor cortex (C3). The data support the design of NIRS-based brain-computer interfaces that trigger a robotic hand orthosis for post-stroke motor recovery, and the paper compares feature vector compositions for that purpose. This BIDS-NIRS copy contains oxygenated and deoxygenated haemoglobin concentration changes from the original figshare release.",
+  "methods_description": "Data were recorded with a Shimadzu LABNIRS system at a sampling rate of 8.33 Hz, using nine channels formed by four emitter-detector optode pairs positioned over C3 (10-20 system). Each session had a 60 s rest and 15 unit trials of 50 s: 5 s ready, 15 s right-hand closing, and 30 s hand opening. HbO and HbR concentration changes were converted unchanged to SNIRF.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -20,27 +20,19 @@
       "term": "fNIRS"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
-      "term": "Brain-Computer Interfaces",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
+      "term": "brain-computer interface"
     },
     {
       "term": "motor execution"
     },
     {
-      "term": "Stroke Rehabilitation",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D000071939"
+      "term": "stroke rehabilitation"
     },
     {
       "term": "robotic hand orthosis"
+    },
+    {
+      "term": "hemoglobin"
     }
   ],
   "related_identifiers": [
@@ -81,5 +73,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "3314a9fc43ad25302867b4c7e089ea7c0a5da790d9442e9b98ed2736d08bd8b6"
+  "source_hash": "579907ec15bae760b452bbf36c4603d15a75717f4b7659a9939c7f599684f321"
 }
